@@ -1,0 +1,21 @@
+.header {
+  padding: 0px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 1;
+}
+
+.h-socials {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.h-link {
+  text-decoration: none;
+  color: black;
+}

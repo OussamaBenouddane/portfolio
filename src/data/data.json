@@ -1,0 +1,72 @@
+{
+  "projects": {
+    "flutter": [
+      {
+        "id": "course-hub",
+        "logo": "course_hub_icon.png",
+        "title": "Course Hub",
+        "description": "Organize what you learn and practice in one App.",
+        "technologies": ["Flutter", "Riverpod", "Sembast"],
+        "image": "course_hub_light.jpg",
+        "link": ""
+      },
+      {
+        "id": "pomodoro-focus",
+        "logo": "pomodoro_icon.png",
+        "title": "Pomodoro Focus",
+        "description": "Increase your focus and track your activity with pomodoro style sessions.",
+        "technologies": ["Flutter", "Riverpod", "Sqflite"],
+        "image": "pomodoro_light.jpg",
+        "link": ""
+      },
+      {
+        "id": "skill-monitor",
+        "logo": "skill_monitor_icon.png",
+        "title": "Skill Monitor",
+        "description": "Stay dedicated to improve with this xp style skill tracker.",
+        "technologies": ["Flutter", "GetX", "Sqflite"],
+        "image": "skill_monitor_light.jpg",
+        "link": ""
+      }
+    ],
+    "javaScript": [
+      {
+        "id": "shop-station",
+        "logo": "",
+        "title": "Shop Station",
+        "description": "E-Commerce platform design, with Admin Panel and Checkout.",
+        "technologies": ["NextJS", "ExpressJS", "MongoDB"],
+        "image": "",
+        "link": ""
+      },
+      {
+        "id": "emotion-recognizer",
+        "logo": "",
+        "title": "Emotion Recognizer",
+        "description": "Frontend design for Arabic Speech Emotion Recognition AI model",
+        "technologies": ["NextJS", "FastAPI", "Python"],
+        "image": "",
+        "link": ""
+      }
+    ]
+  },
+
+  "about": {
+    "name": "Mosta",
+    "contacts": {
+      "email": {
+        "logo": "",
+        "link": "email"
+      },
+      "github": {
+        "logo": "",
+        "link": "github"
+      },
+      "linkedIn": {
+        "logo": "",
+        "link": "linkedin"
+      }
+    },
+    "bio": "jjkbjbjbjkbjkbjkbjbjkbjbhbhscbcydbsvhbsh"
+  }
+}

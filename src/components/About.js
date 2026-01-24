@@ -1,0 +1,15 @@
+import React from 'react'
+import { Divider } from './Divider'
+import { about } from '@/app/portfolio'
+import '@/components/styles/about.css'
+
+export const About = () => {
+  return (
+    <div className='about'>
+      <Divider text='About' />
+      <div>
+        {about.bio}
+      </div>
+    </div>
+  )
+}
