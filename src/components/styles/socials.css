@@ -1,0 +1,40 @@
+.socials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+}
+
+.socials li {
+  transition: var(--transition-base);
+}
+
+.link {
+  text-decoration: none;
+  color: var(--color-text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-img {
+  object-fit: contain;
+  cursor: pointer;
+  transition: var(--transition-base);
+  padding: 0.5rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg-tertiary);
+  box-shadow: var(--shadow-sm);
+}
+
+.social-img:hover {
+  transform: translateY(-4px) scale(1.1);
+  box-shadow: var(--shadow-lg);
+  background: linear-gradient(135deg, var(--color-primary-light), var(--color-secondary));
+}
+
+.social-img:active {
+  transform: translateY(-2px) scale(1.05);
+}

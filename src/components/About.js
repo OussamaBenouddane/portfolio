@@ -7,7 +7,7 @@ export const About = () => {
   return (
     <div className='about'>
       <Divider text='About' />
-      <div>
+      <div className='about-bio'>
         {about.bio}
       </div>
     </div>

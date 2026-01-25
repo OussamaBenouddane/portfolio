@@ -3,7 +3,6 @@
     "flutter": [
       {
         "id": "course-hub",
-        "logo": "course_hub_icon.png",
         "title": "Course Hub",
         "description": "Organize what you learn and practice in one App.",
         "technologies": ["Flutter", "Riverpod", "Sembast"],
@@ -12,7 +11,6 @@
       },
       {
         "id": "pomodoro-focus",
-        "logo": "pomodoro_icon.png",
         "title": "Pomodoro Focus",
         "description": "Increase your focus and track your activity with pomodoro style sessions.",
         "technologies": ["Flutter", "Riverpod", "Sqflite"],
@@ -21,7 +19,6 @@
       },
       {
         "id": "skill-monitor",
-        "logo": "skill_monitor_icon.png",
         "title": "Skill Monitor",
         "description": "Stay dedicated to improve with this xp style skill tracker.",
         "technologies": ["Flutter", "GetX", "Sqflite"],
@@ -32,7 +29,6 @@
     "javaScript": [
       {
         "id": "shop-station",
-        "logo": "",
         "title": "Shop Station",
         "description": "E-Commerce platform design, with Admin Panel and Checkout.",
         "technologies": ["NextJS", "ExpressJS", "MongoDB"],
@@ -41,7 +37,6 @@
       },
       {
         "id": "emotion-recognizer",
-        "logo": "",
         "title": "Emotion Recognizer",
         "description": "Frontend design for Arabic Speech Emotion Recognition AI model",
         "technologies": ["NextJS", "FastAPI", "Python"],
@@ -55,18 +50,18 @@
     "name": "Mosta",
     "contacts": {
       "email": {
-        "logo": "",
+        "logo": "gmail_logo.png",
         "link": "email"
       },
       "github": {
-        "logo": "",
+        "logo": "github_logo.png",
         "link": "github"
       },
       "linkedIn": {
-        "logo": "",
+        "logo": "linkedin_logo.png",
         "link": "linkedin"
       }
     },
-    "bio": "jjkbjbjbjkbjkbjkbjbjkbjbhbhscbcydbsvhbsh"
+    "bio": "I’m a developer focused on building maintainable apps with clean architecture.\nI enjoy turning complex problems into simple, intuitive systems.\nCurrently working on mobile and web projects using Flutter and Next.js."
   }
 }

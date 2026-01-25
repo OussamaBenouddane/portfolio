@@ -1,21 +1,21 @@
 .header {
-  padding: 0px 20px;
+  padding: 1.25rem 2rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
   position: sticky;
   top: 0;
-  background-color: white;
-  z-index: 1;
+  background-color: var(--color-surface);
+  backdrop-filter: blur(10px);
+  background-color: rgba(255, 255, 255, 0.9);
+  z-index: 1000;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-base);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
 }
 
-.h-socials {
-  display: flex;
-  gap: 20px;
-  list-style: none;
-}
-
-.h-link {
-  text-decoration: none;
-  color: black;
+.header:hover {
+  box-shadow: var(--shadow-md);
 }

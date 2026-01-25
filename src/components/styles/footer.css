@@ -1,20 +1,10 @@
 .footer {
-  padding: 20px;
+  padding: 3rem 2rem;
   display: flex;
   flex-direction: column;
-  gap: 20px;
   align-items: center;
   text-align: center;
-}
-
-.f-socials {
-  display: flex;
-  gap: 20px;
-  list-style: none;
-  padding: 0;
-}
-
-.f-link {
-  text-decoration: none;
-  color: black;
+  background: linear-gradient(135deg, var(--color-bg-tertiary) 0%, var(--color-bg) 100%);
+  margin-top: 2rem;
+  gap: 2rem;
 }

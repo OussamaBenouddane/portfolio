@@ -1,16 +1,28 @@
 .divider {
-  font-size: 24px;
+  font-size: 2rem;
+  font-weight: 700;
   display: flex;
   align-items: center;
   width: 100%;
-  margin-top: 30px;
+  margin-top: 2rem;
+  color: var(--color-text-primary);
+  position: relative;
 }
 
 .divider::before,
 .divider::after {
   content: '';
   flex: 1;
-  padding: 1px;
-  background-color: black;
-  margin: 5px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--color-primary), transparent);
+  margin: 0 1rem;
+  border-radius: var(--radius-sm);
+}
+
+.divider::before {
+  background: linear-gradient(90deg, transparent, var(--color-primary));
+}
+
+.divider::after {
+  background: linear-gradient(90deg, var(--color-primary), transparent);
 }
