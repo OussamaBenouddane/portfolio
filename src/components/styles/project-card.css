@@ -123,3 +123,8 @@
   border-radius: var(--radius-lg);
   object-fit: cover;
 }
+
+.repo-link {
+  margin-top: 1.5rem;
+  width: fit-content;
+}

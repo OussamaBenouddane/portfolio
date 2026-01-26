@@ -7,7 +7,7 @@
         "description": "Organize what you learn and practice in one App.",
         "technologies": ["Flutter", "Riverpod", "Sembast"],
         "image": "course_hub_light.jpg",
-        "link": ""
+        "link": "https://github.com/OussamaBenouddane/Course-Hub"
       },
       {
         "id": "pomodoro-focus",
@@ -15,7 +15,7 @@
         "description": "Increase your focus and track your activity with pomodoro style sessions.",
         "technologies": ["Flutter", "Riverpod", "Sqflite"],
         "image": "pomodoro_light.jpg",
-        "link": ""
+        "link": "https://github.com/OussamaBenouddane/pomodoro_app"
       },
       {
         "id": "skill-monitor",
@@ -23,7 +23,7 @@
         "description": "Stay dedicated to improve with this xp style skill tracker.",
         "technologies": ["Flutter", "GetX", "Sqflite"],
         "image": "skill_monitor_light.jpg",
-        "link": ""
+        "link": "https://github.com/OussamaBenouddane/skill_monitor"
       }
     ],
     "javaScript": [
@@ -32,36 +32,36 @@
         "title": "Shop Station",
         "description": "E-Commerce platform design, with Admin Panel and Checkout.",
         "technologies": ["NextJS", "ExpressJS", "MongoDB"],
-        "image": "",
-        "link": ""
+        "image": "shop_station.png",
+        "link": "https://github.com/OussamaBenouddane/Shop-Station"
       },
       {
         "id": "emotion-recognizer",
         "title": "Emotion Recognizer",
         "description": "Frontend design for Arabic Speech Emotion Recognition AI model",
         "technologies": ["NextJS", "FastAPI", "Python"],
-        "image": "",
-        "link": ""
+        "image": "emotion_recognizer.png",
+        "link": "https://github.com/OussamaBenouddane/emotion-testing"
       }
     ]
   },
 
   "about": {
-    "name": "Mosta",
+    "name": "Benouddane Oussama Mustapha",
     "contacts": {
       "email": {
         "logo": "gmail_logo.png",
-        "link": "email"
+        "link": "https://mail.google.com/mail/?view=cm&fs=1&to=benouddanemustapha@gmail.com"
       },
       "github": {
         "logo": "github_logo.png",
-        "link": "github"
+        "link": "https://github.com/OussamaBenouddane"
       },
       "linkedIn": {
         "logo": "linkedin_logo.png",
-        "link": "linkedin"
+        "link": "https://www.linkedin.com/in/benouddane-oussama-275082389/"
       }
     },
-    "bio": "I’m a developer focused on building maintainable apps with clean architecture.\nI enjoy turning complex problems into simple, intuitive systems.\nCurrently working on mobile and web projects using Flutter and Next.js."
+    "bio": "I’m a developer focused on building maintainable apps with clean architecture.\nI enjoy making useful apps with cool ideas.\nCurrently working on mobile and web projects using Flutter and Next.js."
   }
 }

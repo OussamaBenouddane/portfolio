@@ -16,17 +16,18 @@ export const ProjectCard = ({ data }) => {
             </div>
           ))}
         </div>
-        <Link href={data.link}>
+        <Link href={data.link} target="_blank" className="repo-link">
           <button>GitHub Link</button>
         </Link>
       </div>
       <div className="project-img">
         <Image
           src={`/screenshots/${data.image}`}
-          width={150}
-          height={200}
+          width={200}
+          height={250}
           alt=""
           loading="eager"
+          className="screenshot"
         />
       </div>
     </div>

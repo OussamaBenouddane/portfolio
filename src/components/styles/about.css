@@ -3,8 +3,8 @@
   flex-direction: column;
   gap: 2rem;
   align-items: center;
-  padding: 3rem 2rem;
-  text-align: center;
+  padding: 1rem 2rem;
+  text-align: start;
   background: linear-gradient(135deg, var(--color-bg) 0%, var(--color-bg-tertiary) 100%);
 }
 
@@ -13,7 +13,7 @@
   display: flex;
   flex-wrap: wrap;
   max-width: 700px;
-  font-size: 1.125rem;
+  font-size: 20px;
   line-height: 1.8;
   color: var(--color-text-secondary);
   padding: 2rem;
