@@ -1,7 +1,7 @@
 import React from "react";
-import Image from "next/image";
 import "@/components/styles/project-card.css";
 import Link from "next/link";
+import ProjectImage from "./ProjectImage";
 
 export const ProjectCard = ({ data }) => {
   return (
@@ -20,16 +20,9 @@ export const ProjectCard = ({ data }) => {
           <button>GitHub Link</button>
         </Link>
       </div>
-      <div className="project-img">
-        <Image
-          src={`/screenshots/${data.image}`}
-          width={200}
-          height={250}
-          alt=""
-          loading="eager"
-          className="screenshot"
-        />
-      </div>
+      <ProjectImage coverImage={data.cover_image} screenshots={data.screenshots} />
     </div>
   );
 };
+
+

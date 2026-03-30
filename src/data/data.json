@@ -2,27 +2,61 @@
   "projects": {
     "flutter": [
       {
+        "id": "tournament_world",
+        "title": "Tournament World",
+        "description": "Keep competition with your friends and go for the win.",
+        "technologies": ["Riverpod", "Sqflite"],
+        "cover_image": "tournaments.jpg",
+        "screenshots": [
+          "tournament_world/tournaments.jpg",
+          "tournament_world/create_tournament.jpg",
+          "tournament_world/tournament_info.jpg",
+          "tournament_world/tournament_schedule.jpg",
+          "tournament_world/tournament_stats.jpg",
+          "tournament_world/player_stats.jpg",
+          "tournament_world/head2head_stats.jpg"
+        ],
+        "link": "https://github.com/OussamaBenouddane/Tournament-App"
+      },
+      {
         "id": "course-hub",
         "title": "Course Hub",
         "description": "Organize what you learn and practice in one App.",
-        "technologies": ["Flutter", "Riverpod", "Sembast"],
-        "image": "course_hub_light.jpg",
+        "technologies": ["Riverpod", "Sembast"],
+        "cover_image": "course_hub/1.jpg",
+        "screenshots": [
+          "course_hub/1.jpg",
+          "course_hub/2.jpg",
+          "course_hub/3.jpg",
+          "course_hub/4.jpg",
+          "course_hub/5.jpg"
+        ],
         "link": "https://github.com/OussamaBenouddane/Course-Hub"
       },
       {
         "id": "pomodoro-focus",
         "title": "Pomodoro Focus",
         "description": "Increase your focus and track your activity with pomodoro style sessions.",
-        "technologies": ["Flutter", "Riverpod", "Sqflite"],
-        "image": "pomodoro_light.jpg",
+        "technologies": ["Riverpod", "Sqflite"],
+        "cover_image": "pomodoro_focus/1.jpg",
+        "screenshots": [
+          "pomodoro_focus/1.jpg",
+          "pomodoro_focus/2.jpg",
+          "pomodoro_focus/3.jpg",
+          "pomodoro_focus/4.jpg"
+        ],
         "link": "https://github.com/OussamaBenouddane/pomodoro_app"
       },
       {
         "id": "skill-monitor",
         "title": "Skill Monitor",
         "description": "Stay dedicated to improve with this xp style skill tracker.",
-        "technologies": ["Flutter", "GetX", "Sqflite"],
-        "image": "skill_monitor_light.jpg",
+        "technologies": ["GetX", "Sqflite"],
+        "cover_image": "skill_monitor/1.jpg",
+        "screenshots": [
+          "skill_monitor/1.jpg",
+          "skill_monitor/2.jpg"
+        ],
         "link": "https://github.com/OussamaBenouddane/skill_monitor"
       }
     ],
@@ -32,7 +66,8 @@
         "title": "Shop Station",
         "description": "E-Commerce platform design, with Admin Panel and Checkout.",
         "technologies": ["NextJS", "ExpressJS", "MongoDB"],
-        "image": "shop_station.png",
+        "cover_image": "shop_station/shop_station.png",
+        "screenshots": ["shop_station/1.png", "shop_station/2.png"],
         "link": "https://github.com/OussamaBenouddane/Shop-Station"
       },
       {
@@ -40,8 +75,18 @@
         "title": "Emotion Recognizer",
         "description": "Frontend design for Arabic Speech Emotion Recognition AI model",
         "technologies": ["NextJS", "FastAPI", "Python"],
-        "image": "emotion_recognizer.png",
+        "cover_image": "emotion_recognizer/emotion_recognizer.png",
+        "screenshots": ["emotion_recognizer/1.png", "emotion_recognizer/2.png", "emotion_recognizer/3.png"],
         "link": "https://github.com/OussamaBenouddane/emotion-testing"
+      },
+      {
+        "id": "task-master",
+        "title": "Task Master",
+        "description": "Small Task Management App with a clean UI",
+        "technologies": ["ReactJS", "DexieDB"],
+        "cover_image": "task_master/1.png",
+        "screenshots": ["task_master/1.png", "task_master/2.png"],
+        "link": "https://github.com/OussamaBenouddane/Task-Master"
       }
     ]
   },

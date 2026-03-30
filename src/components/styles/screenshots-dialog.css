@@ -1,0 +1,236 @@
+/* ── Dialog shell ─────────────────────────────────────────────────────────── */
+
+.screenshots-dialog {
+  /* reset browser defaults */
+  border: none;
+  padding: 0;
+  background: transparent;
+  outline: none;
+  overflow: visible;
+
+  /* centered in viewport */
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: fit-content;
+  height: fit-content;
+  max-width: 100vw;
+  max-height: 100vh;
+}
+
+.screenshots-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.88);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* ── Inner wrapper (blocks backdrop click-through) ────────────────────────── */
+
+.dialog-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: #141414;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.7);
+
+  /* constrain overall size */
+  width: min(880px, 92vw);
+  max-height: 90vh;
+  overflow: hidden;
+}
+
+/* ── Close button ─────────────────────────────────────────────────────────── */
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.close-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+/* ── Viewer area ──────────────────────────────────────────────────────────── */
+
+.viewer {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: #0a0a0a;
+}
+
+/* ── Image container ──────────────────────────────────────────────────────── */
+
+.image-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.viewer-image {
+  /* natural sizing: portrait shots stay tall, landscape stay wide */
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+  border-radius: 6px;
+  transition: opacity 0.2s ease;
+}
+
+/* ── Navigation arrows ────────────────────────────────────────────────────── */
+
+.nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 56px;
+  border: none;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.5);
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, transform 0.15s;
+}
+
+.nav:hover {
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+}
+
+.nav.left {
+  left: 8px;
+}
+
+.nav.left:hover {
+  transform: translateY(-50%) translateX(-1px);
+}
+
+.nav.right {
+  right: 8px;
+}
+
+.nav.right:hover {
+  transform: translateY(-50%) translateX(1px);
+}
+
+/* ── Counter ──────────────────────────────────────────────────────────────── */
+
+.counter {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+  user-select: none;
+}
+
+/* ── Thumbnails ───────────────────────────────────────────────────────────── */
+
+.thumbnails {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 4px 4px 2px;
+  overflow-x: auto;
+  width: 100%;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.15) transparent;
+}
+
+.thumbnails::-webkit-scrollbar {
+  height: 4px;
+}
+
+.thumbnails::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 2px;
+}
+
+.thumb {
+  flex-shrink: 0;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+  cursor: pointer;
+  opacity: 0.45;
+  transition: opacity 0.15s, border-color 0.15s, transform 0.15s;
+  overflow: hidden;
+}
+
+.thumb:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+.thumb.active {
+  opacity: 1;
+  border-color: rgba(255, 255, 255, 0.75);
+}
+
+.thumb-img {
+  display: block;
+  object-fit: cover;
+  border-radius: 3px;
+  width: 80px;
+  height: 52px;
+}
+
+/* ── Mobile adjustments ───────────────────────────────────────────────────── */
+
+@media (max-width: 480px) {
+  .dialog-inner {
+    width: 100vw;
+    max-height: 100dvh;
+    border-radius: 0;
+    padding: 12px 8px;
+    gap: 8px;
+  }
+
+  .viewer {
+    max-height: 50vh;
+  }
+
+  .nav {
+    width: 34px;
+    height: 44px;
+    font-size: 22px;
+  }
+
+  .thumb-img {
+    width: 60px;
+    height: 40px;
+  }
+}
