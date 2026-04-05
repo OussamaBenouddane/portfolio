@@ -5,16 +5,13 @@
         "id": "tournament_world",
         "title": "Tournament World",
         "description": "Keep competition with your friends and go for the win.",
-        "technologies": ["Riverpod", "Sqflite"],
-        "cover_image": "tournaments.jpg",
+        "technologies": ["Riverpod", "Firebase"],
+        "cover_image": "tournament_world/1.jpg",
         "screenshots": [
-          "tournament_world/tournaments.jpg",
-          "tournament_world/create_tournament.jpg",
-          "tournament_world/tournament_info.jpg",
-          "tournament_world/tournament_schedule.jpg",
-          "tournament_world/tournament_stats.jpg",
-          "tournament_world/player_stats.jpg",
-          "tournament_world/head2head_stats.jpg"
+          "tournament_world/1.jpg",
+          "tournament_world/2.jpg",
+          "tournament_world/3.jpg",
+          "tournament_world/4.jpg"
         ],
         "link": "https://github.com/OussamaBenouddane/Tournament-App"
       },
