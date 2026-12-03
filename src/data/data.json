@@ -61,7 +61,7 @@
       {
         "id": "room-vibes",
         "title": "Room Vibes",
-        "description": "E-Commerce platform design, with Admin Panel and Checkout.",
+        "description": "Join rooms with your friends and listen to the shared playlist you create together.",
         "technologies": ["ReactJS", "ExpressJS", "Socket.IO", "MongoDB"],
         "cover_image": "room_vibes/mobile_home.jpg",
         "screenshots": ["room_vibes/mobile_home.jpg", "room_vibes/mobile_room.jpg", "room_vibes/pc_home.png", "room_vibes/pc_room.png"],
