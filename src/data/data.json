@@ -59,6 +59,15 @@
     ],
     "javaScript": [
       {
+        "id": "room-vibes",
+        "title": "Room Vibes",
+        "description": "E-Commerce platform design, with Admin Panel and Checkout.",
+        "technologies": ["ReactJS", "ExpressJS", "Socket.IO", "MongoDB"],
+        "cover_image": "room_vibes/mobile_home.jpg",
+        "screenshots": ["room_vibes/mobile_home.jpg", "room_vibes/mobile_room.jpg", "room_vibes/pc_home.png", "room_vibes/pc_room.png"],
+        "link": "https://github.com/OussamaBenouddane/Room-Vibes"
+      },
+      {
         "id": "shop-station",
         "title": "Shop Station",
         "description": "E-Commerce platform design, with Admin Panel and Checkout.",
